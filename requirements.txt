@@ -9,7 +9,7 @@ aiosqlite==0.22.1
     # via dropbot (pyproject.toml)
 alembic==1.20.1
     # via dropbot (pyproject.toml)
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via fastapi
 annotated-types==0.8.0
     # via pydantic
@@ -21,7 +21,7 @@ attrs==26.1.0
     # via aiohttp
 click==8.5.1
     # via uvicorn
-fastapi==0.162.0
+fastapi==0.168.3
     # via dropbot (pyproject.toml)
 frozenlist==1.8.0
     # via
@@ -31,7 +31,7 @@ greenlet==3.5.6
     # via sqlalchemy
 h11==0.16.0
     # via uvicorn
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   yarl
@@ -43,27 +43,27 @@ markupsafe==3.0.4
     # via
     #   jinja2
     #   mako
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.2
     # via fastapi
 propcache==0.5.4
     # via
     #   aiohttp
     #   yarl
-pydantic==2.14.3
+pydantic==2.14.4
     # via fastapi
-pydantic-core==2.50.4
+pydantic-core==2.50.5
     # via pydantic
-python-multipart==0.0.33
+python-multipart==0.0.37
     # via dropbot (pyproject.toml)
-sqlalchemy==2.1.8
+sqlalchemy==2.1.10
     # via
     #   alembic
     #   dropbot (pyproject.toml)
-starlette==1.10.0
+starlette==1.11.0
     # via fastapi
 typing-extensions==4.16.0
     # via
@@ -79,7 +79,7 @@ typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
-uvicorn==0.54.0
+uvicorn==0.58.0
     # via dropbot (pyproject.toml)
 yarl==1.25.1
     # via aiohttp
